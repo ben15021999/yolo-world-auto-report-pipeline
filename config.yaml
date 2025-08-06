@@ -1,0 +1,9 @@
+paths:
+  transcript: ./commentary/2022-12-19T02_15_00Z_FIFA_World_Cup_2022_-_Replay_Final_-_Argentina_v_France_m001gcn5_original.srt_merged.srt
+  video: ./2022-11-23T01_45_00Z_FIFA_World_Cup_2022_-_Replay_Argentina_v_Saudi_Arabia_1stHalf.mp4
+
+video:
+  fps: 3 # frames per second
+
+ranking:
+  top_k: 3
